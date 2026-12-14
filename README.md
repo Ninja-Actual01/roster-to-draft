@@ -21,7 +21,11 @@ The release zip already includes `node_modules` and a compiled `roster-extract.d
 
 ## Quick start (release zip)
 
-Download `roster-to-draft-v1.0.0-win-x64.zip` from the GitHub release, extract it, and run:
+Download `roster-to-draft-v1.0.0-win-x64.zip` from the GitHub release:
+
+https://github.com/Ninja-Actual01/roster-to-draft/releases/latest
+
+Extract it and run:
 
 ```powershell
 cd roster-to-draft
