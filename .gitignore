@@ -1,0 +1,9 @@
+node_modules/
+out/
+work/
+extractor/bin/
+extractor/obj/
+release/roster-to-draft/
+*.user
+*.suo
+.vs/
